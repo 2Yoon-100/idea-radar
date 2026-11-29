@@ -1,14 +1,5 @@
 [
   {
-    "date": "2026-09-30",
-    "total_posts": 1085,
-    "today_posts": 17,
-    "ideas_count": 0,
-    "top_category": "",
-    "top_score": 0,
-    "recommendation": ""
-  },
-  {
     "date": "2026-10-01",
     "total_posts": 1090,
     "today_posts": 14,
@@ -538,5 +529,14 @@
     "top_category": "AI 및 미래 기술에 대한 불안감",
     "top_score": 9,
     "recommendation": ""
+  },
+  {
+    "date": "2026-11-29",
+    "total_posts": 751,
+    "today_posts": 6,
+    "ideas_count": 7,
+    "top_category": "스타트업 운영 및 비즈니스",
+    "top_score": 9,
+    "recommendation": "스타트업 운영 및 비즈니스: LaunchLab"
   }
 ]
