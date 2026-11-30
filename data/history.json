@@ -1,14 +1,5 @@
 [
   {
-    "date": "2026-10-01",
-    "total_posts": 1090,
-    "today_posts": 14,
-    "ideas_count": 0,
-    "top_category": "",
-    "top_score": 0,
-    "recommendation": ""
-  },
-  {
     "date": "2026-10-02",
     "total_posts": 1069,
     "today_posts": 16,
@@ -538,5 +529,14 @@
     "top_category": "스타트업 운영 및 비즈니스",
     "top_score": 9,
     "recommendation": "스타트업 운영 및 비즈니스: LaunchLab"
+  },
+  {
+    "date": "2026-11-30",
+    "total_posts": 722,
+    "today_posts": 5,
+    "ideas_count": 10,
+    "top_category": "AI 코드 생성 법적/윤리 문제",
+    "top_score": 9,
+    "recommendation": "CodeGuard Pro"
   }
 ]
