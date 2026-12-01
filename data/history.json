@@ -1,14 +1,5 @@
 [
   {
-    "date": "2026-10-02",
-    "total_posts": 1069,
-    "today_posts": 16,
-    "ideas_count": 0,
-    "top_category": "",
-    "top_score": 0,
-    "recommendation": ""
-  },
-  {
     "date": "2026-10-03",
     "total_posts": 1063,
     "today_posts": 10,
@@ -538,5 +529,14 @@
     "top_category": "AI 코드 생성 법적/윤리 문제",
     "top_score": 9,
     "recommendation": "CodeGuard Pro"
+  },
+  {
+    "date": "2026-12-01",
+    "total_posts": 695,
+    "today_posts": 10,
+    "ideas_count": 6,
+    "top_category": "보안 및 사이버 위협",
+    "top_score": 9,
+    "recommendation": "CodeMentor AI"
   }
 ]
