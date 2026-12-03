@@ -1,14 +1,5 @@
 [
   {
-    "date": "2026-10-04",
-    "total_posts": 1066,
-    "today_posts": 4,
-    "ideas_count": 0,
-    "top_category": "",
-    "top_score": 0,
-    "recommendation": ""
-  },
-  {
     "date": "2026-10-05",
     "total_posts": 1084,
     "today_posts": 15,
@@ -538,5 +529,14 @@
     "top_category": "보안 및 위험 관리",
     "top_score": 10,
     "recommendation": "보안 및 위험 관리: SecureWatch"
+  },
+  {
+    "date": "2026-12-03",
+    "total_posts": 639,
+    "today_posts": 14,
+    "ideas_count": 6,
+    "top_category": "AI 시대 커리어 및 삶의 의미",
+    "top_score": 9,
+    "recommendation": "CareerShift"
   }
 ]
