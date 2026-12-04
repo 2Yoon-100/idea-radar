@@ -1,14 +1,5 @@
 [
   {
-    "date": "2026-10-05",
-    "total_posts": 1084,
-    "today_posts": 15,
-    "ideas_count": 0,
-    "top_category": "",
-    "top_score": 0,
-    "recommendation": ""
-  },
-  {
     "date": "2026-10-06",
     "total_posts": 1059,
     "today_posts": 9,
@@ -538,5 +529,14 @@
     "top_category": "AI 시대 커리어 및 삶의 의미",
     "top_score": 9,
     "recommendation": "CareerShift"
+  },
+  {
+    "date": "2026-12-04",
+    "total_posts": 600,
+    "today_posts": 2,
+    "ideas_count": 6,
+    "top_category": "AI/ML 개발 도구 및 플랫폼",
+    "top_score": 9,
+    "recommendation": ""
   }
 ]
