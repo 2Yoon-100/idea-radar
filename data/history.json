@@ -1,14 +1,5 @@
 [
   {
-    "date": "2026-10-06",
-    "total_posts": 1059,
-    "today_posts": 9,
-    "ideas_count": 0,
-    "top_category": "",
-    "top_score": 0,
-    "recommendation": ""
-  },
-  {
     "date": "2026-10-07",
     "total_posts": 1063,
     "today_posts": 16,
@@ -538,5 +529,14 @@
     "top_category": "AI/ML 개발 도구 및 플랫폼",
     "top_score": 9,
     "recommendation": ""
+  },
+  {
+    "date": "2026-12-05",
+    "total_posts": 573,
+    "today_posts": 8,
+    "ideas_count": 7,
+    "top_category": "보안 및 암호화 기술",
+    "top_score": 9,
+    "recommendation": "QuantumGuard (보안 및 암호화 기술)"
   }
 ]
