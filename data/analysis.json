@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-11 11:51",
-  "date": "2026-12-11",
+  "generated_at": "2026-12-12 12:02",
+  "date": "2026-12-12",
   "stats": {
-    "total_posts": 436,
-    "today_posts": 5,
+    "total_posts": 411,
+    "today_posts": 2,
     "sources": {
-      "hackernews": 20
+      "hackernews": 7
     },
     "languages": {
       "ko": 0,
-      "en": 20
+      "en": 7
     },
     "subreddits": {}
   },

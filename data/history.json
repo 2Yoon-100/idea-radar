@@ -1,14 +1,5 @@
 [
   {
-    "date": "2026-10-13",
-    "total_posts": 1060,
-    "today_posts": 12,
-    "ideas_count": 0,
-    "top_category": "",
-    "top_score": 0,
-    "recommendation": ""
-  },
-  {
     "date": "2026-10-14",
     "total_posts": 1058,
     "today_posts": 16,
@@ -534,6 +525,15 @@
     "date": "2026-12-11",
     "total_posts": 436,
     "today_posts": 5,
+    "ideas_count": 0,
+    "top_category": "",
+    "top_score": 0,
+    "recommendation": ""
+  },
+  {
+    "date": "2026-12-12",
+    "total_posts": 411,
+    "today_posts": 2,
     "ideas_count": 0,
     "top_category": "",
     "top_score": 0,
