@@ -1,77 +1,5 @@
 [
   {
-    "id": "50556120",
-    "source": "hackernews",
-    "community": "Hacker News",
-    "title": "Ask HN: What positive impact has AI had in the past 5 years?",
-    "content": "I asked myself this question this morning and I swear I couldn&#x27;t find one single thing.<p>We still have all the problems we had before AI. AI did not solve the climate collapse, did not cure cancer, did not figure society-altering new technologies, did not make politics not suck anymore, did not solve our anxieties...<p>If anything, we&#x27;re all just more anxious today. It succeeded at making my work toxic because of the cyber warfare paranoia, I guess.<p>AI successfully blew and continue",
-    "url": "https://news.ycombinator.com/item?id=50556120",
-    "score": 2,
-    "comments": 8,
-    "date": "2026-11-20",
-    "language": "en"
-  },
-  {
-    "id": "50568364",
-    "source": "hackernews",
-    "community": "Hacker News",
-    "title": "Ask HN: Are you SEO-ing (LLMO?) your job postings?",
-    "content": "I run claude opportunistically looking at positions.<p>It&#x27;s finding forms of prompt injection on some job postings. Is this a generic thing now?",
-    "url": "https://news.ycombinator.com/item?id=50568364",
-    "score": 3,
-    "comments": 1,
-    "date": "2026-11-20",
-    "language": "en"
-  },
-  {
-    "id": "50565484",
-    "source": "hackernews",
-    "community": "Hacker News",
-    "title": "Ask HN: Where do you see Software in 5 years?",
-    "content": "I wanted to hear some good opinions on all things AI and how they transform the Software industry. I&#x27;m anxious about the future and lack the foresight to form any opinion on what to do next.<p>For context, I&#x27;m a L4 SWE that has more or less say 5-10 yrs of exp.<p>I&#x27;ve enjoyed my work throughout my career, AI makes me ship more, much more than I could do 3 years ago. I feel I use it well and it translates into really good software.<p>That said, what do you think happens in years to",
-    "url": "https://news.ycombinator.com/item?id=50565484",
-    "score": 14,
-    "comments": 16,
-    "date": "2026-11-20",
-    "language": "en"
-  },
-  {
-    "id": "50564979",
-    "source": "hackernews",
-    "community": "Hacker News",
-    "title": "Ask HN: Who Is Hiring? (November 2026 – We Give a Shit Edition)",
-    "content": "This is a bit of a tongue-in-cheek.<p>Since reading the &quot;We need smart people who give a shit&quot; story (https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=50554045), and the comments underneath it, I realise that there is a good deal of engineers who are disgruntled by how AI is incompatible with smart people who give a shit, how it is turning us into meat proxies and Letzter Mensch.<p>So this is a call for companies and employers with smart management who still give a shit, who do not ",
-    "url": "https://news.ycombinator.com/item?id=50564979",
-    "score": 6,
-    "comments": 1,
-    "date": "2026-11-20",
-    "language": "en"
-  },
-  {
-    "id": "50561078",
-    "source": "hackernews",
-    "community": "Hacker News",
-    "title": "Ask HN: How to stay disciplined when tail-risk taking is rewarded?",
-    "content": "I try to be a rational, rule-following actor.<p>Most recently hearing from industry professionals telling me they no longer read the code or care to understand anything that&#x27;s shipped. I don&#x27;t understand how a rational actor can assume &quot;ownership&quot; of a product and the associated blame if something goes wrong if the system under which they work requires them to ship at a pace which removes the capacity for diligence thereof.<p>The example being, if you ship AI code for 1 year ",
-    "url": "https://news.ycombinator.com/item?id=50561078",
-    "score": 1,
-    "comments": 0,
-    "date": "2026-11-20",
-    "language": "en"
-  },
-  {
-    "id": "50560915",
-    "source": "hackernews",
-    "community": "Hacker News",
-    "title": "Ask HN: When was the last time you thought \"that's bad API design\"?",
-    "content": "I used to be irrationally impressed when I saw good API design and docs.<p>Now I can&#x27;t remember the last time I sat down and spent meaningful time reading docs for a platform. I&#x27;ve just gotten in the habit of pointing Claude at them or using a service like Context7 for the past year or so.<p>As a consumer, I&#x27;ve realized that I&#x27;m not even sure which services I use that have good or badly designed APIs.<p>If you maintain an API, have you changed how you write docs now that the ",
-    "url": "https://news.ycombinator.com/item?id=50560915",
-    "score": 5,
-    "comments": 1,
-    "date": "2026-11-20",
-    "language": "en"
-  },
-  {
     "id": "50584813",
     "source": "hackernews",
     "community": "Hacker News",
@@ -3021,6 +2949,90 @@
     "score": 1,
     "comments": 1,
     "date": "2026-12-20",
+    "language": "en"
+  },
+  {
+    "id": "50978937",
+    "source": "hackernews",
+    "community": "Hacker News",
+    "title": "Ask HN: How Do I train my no GPU model from scratch",
+    "content": "I am building a model that lives completly on internet and never uses any GPU.<p>I have configured the basic setup and it responses but now i need datasets to train it on so can anyone please help me figure it out.<p>My plan is to train it first on languages and literature then simple facts and api knowledge so that it can find new content itself and train itself on it and then I will give it basics of coding. Thought it is still training itself by fetching articles from internet and nothing is ",
+    "url": "https://news.ycombinator.com/item?id=50978937",
+    "score": 3,
+    "comments": 4,
+    "date": "2026-12-21",
+    "language": "en"
+  },
+  {
+    "id": "50978406",
+    "source": "hackernews",
+    "community": "Hacker News",
+    "title": "Ask HN: Anyone else losing track of projects across multiple accounts?",
+    "content": "Hey everyone!<p>While experimenting with free tiers of Codex, Antigravity, Railway, Render and other platforms, I ended up using multiple Google and GitHub accounts.<p>Recently, after resetting my PC, I wanted to revisit an old project but couldn&#x27;t remember which account I used, where the repository was or its deployment URL.<p>I&#x27;m thinking of building a platform that automatically discovers and organizes projects across connected accounts, links repositories with deployments, database",
+    "url": "https://news.ycombinator.com/item?id=50978406",
+    "score": 2,
+    "comments": 0,
+    "date": "2026-12-21",
+    "language": "en"
+  },
+  {
+    "id": "50978361",
+    "source": "hackernews",
+    "community": "Hacker News",
+    "title": "Ask HN: Best Payment gateway for my SaaS app to accept Int. Payment in India",
+    "content": "I have built a SAAS app and website. I want to accept International Payment from India. But I don&#x27;t have a Import&#x2F;Export Code yet or GST. How do I accept payments for subscriptions as a lot of my subscriptions are getting failed due to payment failure. Current setup is Razorpay but it is not allowing me to accept international card payments. I also have payment integrated in my website, but it requires users to login to paypal to make the payment , which makes them drop the payment. Ne",
+    "url": "https://news.ycombinator.com/item?id=50978361",
+    "score": 2,
+    "comments": 0,
+    "date": "2026-12-21",
+    "language": "en"
+  },
+  {
+    "id": "50977960",
+    "source": "hackernews",
+    "community": "Hacker News",
+    "title": "Ask HN: Is there no way to delete ChatGPT Codex Cloud sessions?",
+    "content": "I tried Codex in the ChatGPT app on my iPhone. Now I have &quot;archived&quot; Codex Cloud sessions and there seems to be no way to delete them.<p>I searched around and found a few reports of this:<p>https:&#x2F;&#x2F;github.com&#x2F;openai&#x2F;codex&#x2F;issues&#x2F;42613<p>https:&#x2F;&#x2F;github.com&#x2F;openai&#x2F;codex&#x2F;issues&#x2F;24610<p>Is this really possible? How is it legal to prevent users from deleting their own data? Doesn&#x27;t this violate data privacy laws like the GDPR?",
+    "url": "https://news.ycombinator.com/item?id=50977960",
+    "score": 1,
+    "comments": 0,
+    "date": "2026-12-21",
+    "language": "en"
+  },
+  {
+    "id": "50976013",
+    "source": "hackernews",
+    "community": "Hacker News",
+    "title": "Ask HN: What are the most pressing scientific issues facing the world today?",
+    "content": "I’m trying to do a Brockman&#x2F;edge.org (https:&#x2F;&#x2F;www.edge.org&#x2F;annual-questions) style annual question series on HN.\nLink to the question on [edge.org](https:&#x2F;&#x2F;www.edge.org&#x2F;annual-question&#x2F;what-are-the-pressing-scientific-issues-for-the-nation-and-the-world-and-what-is)<p>Intro:<p>Imagine yourself invited to address the leaders of the world on the scientific matters.<p>What problems would you want to bring to evenryone&#x27;s attention?<p>Which areas of scient",
+    "url": "https://news.ycombinator.com/item?id=50976013",
+    "score": 3,
+    "comments": 3,
+    "date": "2026-12-21",
+    "language": "en"
+  },
+  {
+    "id": "50974475",
+    "source": "hackernews",
+    "community": "Hacker News",
+    "title": "Ask HN: Shoud softwares go headless now?",
+    "content": "Been thinking whether rise in agents will push interfaces to go headless. I mean in a time when your agent can connect to every software you use, would you still login to that software any more?<p>Interfaces are being limited to a review layer. Execution happens at the headless layer. Humans only make demands, and review execution and the results.<p>But then chat interfaces are linear and requires clear articulation. Without clarity, words cost more than clicking. Each cost point earns a frustra",
+    "url": "https://news.ycombinator.com/item?id=50974475",
+    "score": 10,
+    "comments": 10,
+    "date": "2026-12-21",
+    "language": "en"
+  },
+  {
+    "id": "50974067",
+    "source": "hackernews",
+    "community": "Hacker News",
+    "title": "Ask HN: Replacing Lost State of Flow",
+    "content": "I am sure like many others, almost all of my dev has transitioned from hand writing code to driving agents and as such my day to day has me regularly occupied at a much higher level in which I weigh up decisions, architecture, trade-offs, design, etc.<p>One of the lost aspects of this which I am finding (and i&#x27;m sure others are as well) was the hours of actual code implementation where I would easily find myself in a state of flow with music blaring and effortless manoeuvring around and chu",
+    "url": "https://news.ycombinator.com/item?id=50974067",
+    "score": 3,
+    "comments": 0,
+    "date": "2026-12-21",
     "language": "en"
   }
 ]
