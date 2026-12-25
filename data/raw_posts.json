@@ -1,101 +1,5 @@
 [
   {
-    "id": "50620169",
-    "source": "hackernews",
-    "community": "Hacker News",
-    "title": "Ask HN: Is a college degree still necessary for a programmer?",
-    "content": "Hey everyone,<p>I&#x27;m currently a second-year university student. I also work part-time as a Backend dev. I did my first internship very early on, in 9th grade. Until then, I worked at three different companies and startups. So to speak, already very experienced in CS.<p>But now that AI is developing so rapidly, I&#x27;m a little concerned about my position. Technology is advancing rapidly, and I feel like I won&#x27;t be able to keep up with it anymore and college takes up a lot of time, too",
-    "url": "https://news.ycombinator.com/item?id=50620169",
-    "score": 4,
-    "comments": 15,
-    "date": "2026-11-24",
-    "language": "en"
-  },
-  {
-    "id": "50611758",
-    "source": "hackernews",
-    "community": "Hacker News",
-    "title": "Ask HN: wtf Is Wrong with HN submitters?!",
-    "content": "More precisely, why do we keep tolerating 5 duplicate links&#x2F;stores that all report the same damn thing &quot;Jenson is nos back as CEO blah blah&quot;. If you search for &quot;CEO&quot; on the front page, there are 5 articles&#x2F;links to the same damn thing. Geez.<p>Can we not do something as basic as a &quot;search&quot; and &quot;oh this already got psoted&quot;?",
-    "url": "https://news.ycombinator.com/item?id=50611758",
-    "score": 4,
-    "comments": 8,
-    "date": "2026-11-24",
-    "language": "en"
-  },
-  {
-    "id": "50620275",
-    "source": "hackernews",
-    "community": "Hacker News",
-    "title": "Ask HN: Can I map all the arguments in a topic to \"approach the truth\"?",
-    "content": "Hi HN,\nI wanted to take a stance on these topics people have been arguing all around. There should be some sort of answer, right?<p>I used to go to debates for that end. But I often only see the repetition of the same points, the hardest objection being dodged, etc. I tried AI as well, but it only returns surface level arguments likewise.<p>Is there anyway to preserve debate&#x27;s purpose in trying to see the deepest case, while getting over these “sophistry”?<p>Could I map all the arguments in",
-    "url": "https://news.ycombinator.com/item?id=50620275",
-    "score": 1,
-    "comments": 1,
-    "date": "2026-11-24",
-    "language": "en"
-  },
-  {
-    "id": "50619782",
-    "source": "hackernews",
-    "community": "Hacker News",
-    "title": "Ask HN: Can an actual dev make an equivalent of Life360?",
-    "content": "",
-    "url": "https://news.ycombinator.com/item?id=50619782",
-    "score": 1,
-    "comments": 1,
-    "date": "2026-11-24",
-    "language": "en"
-  },
-  {
-    "id": "50618223",
-    "source": "hackernews",
-    "community": "Hacker News",
-    "title": "Ask HN: Harness vs. Feature Factories",
-    "content": "It seems to me the industry is at a divergence point, with strong forces pull in opposite directions.<p>In the &quot;developers are team leads &#x2F; checkpoint verifiers&quot; corner we have:<p>- Microsoft, re &quot;They build a software factory that builds the product. They don’t build the product&quot; (Nadella) and &quot;become a manager of agents, rather than a person directly doing the work&quot; &lt;https:&#x2F;&#x2F;techcrunch.com&#x2F;2026&#x2F;11&#x2F;18&#x2F;microsoft-ceo-satya-nadell",
-    "url": "https://news.ycombinator.com/item?id=50618223",
-    "score": 2,
-    "comments": 1,
-    "date": "2026-11-24",
-    "language": "en"
-  },
-  {
-    "id": "50615815",
-    "source": "hackernews",
-    "community": "Hacker News",
-    "title": "Ask HN: Did Amazon Get Hacked?",
-    "content": "I just received 3 notifications. E-mail, text and one from the actual Amazon app. It even references the Fire 4k stick I use.<p>These notifications are clearly bogus and not from Amazon. Anyone know of something going on? Obviously the emails could be fake and phishy, but the app notification is the main concern.<p>Here is the email message:<p>We noticed someone tried to connect your device to a new and unknown network. If this way you, no action is necessary. This new network connection will be",
-    "url": "https://news.ycombinator.com/item?id=50615815",
-    "score": 3,
-    "comments": 1,
-    "date": "2026-11-24",
-    "language": "en"
-  },
-  {
-    "id": "50609394",
-    "source": "hackernews",
-    "community": "Hacker News",
-    "title": "Ask HN: How are tech recruiters assessed on their recruiting skills?",
-    "content": "I&#x27;ve been working in tech for around 10 years but I have absolutely no experience at all in tech recruiting. However I have had the experience (well, often displeasure) of going through tech recruiters and the tech hiring process when applying for jobs during my career.<p>As with probably many of you, I&#x27;m quite frustrated with how tech hiring has been in the last year or two during the AI&#x2F;LLM era. It&#x27;s incredibly frustrating to send tens to hundreds of CVs for applications yo",
-    "url": "https://news.ycombinator.com/item?id=50609394",
-    "score": 2,
-    "comments": 3,
-    "date": "2026-11-24",
-    "language": "en"
-  },
-  {
-    "id": "50608585",
-    "source": "hackernews",
-    "community": "Hacker News",
-    "title": "Ask HN: Cybersecurity risk of taking personal devices on business trip to China",
-    "content": "I am going on a business trip to China in the next couple of weeks and my company prohibits taking your work laptop to China and instead issues employees security-hardened devices for use during such trips.  I am not in an especially sensitive role so I have no reason to expect to be targeted but I am starting to question the wisdom of taking my personal devices with me on this trip.  After all, an attacker would not know (or care) that the device is not corporate issued.  My personal policy is ",
-    "url": "https://news.ycombinator.com/item?id=50608585",
-    "score": 2,
-    "comments": 1,
-    "date": "2026-11-24",
-    "language": "en"
-  },
-  {
     "id": "50633601",
     "source": "hackernews",
     "community": "Hacker News",
@@ -3285,6 +3189,66 @@
     "score": 6,
     "comments": 5,
     "date": "2026-12-24",
+    "language": "en"
+  },
+  {
+    "id": "51042375",
+    "source": "hackernews",
+    "community": "Hacker News",
+    "title": "Ask HN: What AI provider lets you do security work?",
+    "content": "I&#x27;ve written a (soon to be open source) library and I want to review some critical parts using AI.<p>Neither Astra&#x2F;Fable will accept the work. I can skirt around their refusal to some extent with dumb tricks like asking them things like, “implement a version without any security issues” and comparing them.<p>But I&#x27;ll never be able to actually trust they&#x27;ve been thorough. Hell, at this point I&#x27;m trusting every subsequent model less because afaict they&#x27;re starting to ",
+    "url": "https://news.ycombinator.com/item?id=51042375",
+    "score": 5,
+    "comments": 1,
+    "date": "2026-12-25",
+    "language": "en"
+  },
+  {
+    "id": "51039208",
+    "source": "hackernews",
+    "community": "Hacker News",
+    "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
+    "content": "Forgive my Grug-brained question here but I&#x27;ve been stuck on this the last few days so I&#x27;m hoping someone will talk me out of making a foolish spending decision.<p>The setup in the title costs $10,799.00 or you can lease it for $224.16 a month for 36 months. At the end of the lease you can buy the hardware by paying the purchase price + sales tax - lease payments. So effectively it&#x27;s 36 month 0% financing.<p>Recently there&#x27;s been a trend of companies (eg. Mount Thor) setting ",
+    "url": "https://news.ycombinator.com/item?id=51039208",
+    "score": 121,
+    "comments": 121,
+    "date": "2026-12-25",
+    "language": "en"
+  },
+  {
+    "id": "51045162",
+    "source": "hackernews",
+    "community": "Hacker News",
+    "title": "Ask HN: Which HN Reader App do you use?",
+    "content": "Hey, im mostly on my phone lately and I want to surf HN. Which ios HN readers do you recommend?",
+    "url": "https://news.ycombinator.com/item?id=51045162",
+    "score": 1,
+    "comments": 2,
+    "date": "2026-12-25",
+    "language": "en"
+  },
+  {
+    "id": "51040177",
+    "source": "hackernews",
+    "community": "Hacker News",
+    "title": "Ask HN: What should the true cost for AI stealing everyone's content be?",
+    "content": "I always see comments that they stole the content, and they should pay for it.  But in this, it is implicit that they should somehow <i>get</i> to pay for it once and own it.<p>We are in the subscription universe now.   \nBuying things is old, subscriptions are new!<p>I think all the AI companies should pay a subscription fee for each &quot;page&quot;, &quot;book&quot;, &quot;song.&quot;  And that it should be for each time its used in any capacity.<p>So for instance, if they use a book&#x27;s co",
+    "url": "https://news.ycombinator.com/item?id=51040177",
+    "score": 2,
+    "comments": 9,
+    "date": "2026-12-25",
+    "language": "en"
+  },
+  {
+    "id": "51037542",
+    "source": "hackernews",
+    "community": "Hacker News",
+    "title": "Ask HN: What have you changed your mind about? Why?",
+    "content": "I’m trying to do a Brockman&#x2F;edge.org (https:&#x2F;&#x2F;www.edge.org&#x2F;annual-questions) style annual question series on HN.<p>Link to the question on [edge.org](https:&#x2F;&#x2F;www.edge.org&#x2F;annual-question&#x2F;what-have-you-changed-your-mind-about-why)<p>Intro:<p>When thinking changes your mind, that&#x27;s philosophy.<p>When God changes your mind, that&#x27;s faith.<p>When facts change your mind, that&#x27;s science.<p>- John Brockman<p>Previous entries in the series:<p>- Decem",
+    "url": "https://news.ycombinator.com/item?id=51037542",
+    "score": 2,
+    "comments": 0,
+    "date": "2026-12-25",
     "language": "en"
   }
 ]
